@@ -189,9 +189,9 @@ Software engineer and AI/ML developer based in Nairobi, Kenya, with a telecom NO
 
 *A small video clip of the recent tech event I attended.*
 
-<p align="center">
-  <video src="https://github.com/ianondieki/ianondieki/raw/main/git_video2.mp4" controls muted preload="metadata" width="800"></video>
-</p>
+<!-- Drag git_video2.mp4 onto the empty line below while editing this file on github.com -->
+
+
 
 <br>
 
