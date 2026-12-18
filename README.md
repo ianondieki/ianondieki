@@ -192,6 +192,11 @@ Software engineer and AI/ML developer based in Nairobi, Kenya, with a telecom NO
 <!-- Drag git_video2.mp4 onto the empty line below while editing this file on github.com -->
 
 
+https://github.com/user-attachments/assets/cc67aa13-0f9d-4ec1-a510-0cd6d371f453
+
+
+
+
 
 <br>
 
