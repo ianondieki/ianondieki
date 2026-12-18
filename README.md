@@ -32,12 +32,16 @@ Software engineer and AI/ML developer based in Nairobi, Kenya, with a telecom NO
 ## 🏅 AWS Badges
 
 <p align="center">
+  <img src="./verify.svg" width="900" alt="Click the digital badges below to verify my credentials with Credly" />
+</p>
+
+<p align="center">
   <a href="https://www.credly.com/badges/aa019c5c-606f-45ba-871c-fb9f312d15af/public_url">
     <img src="./aws-agentic-ai-badge.png" alt="AWS Microcredential: Agentic AI (Demonstrated)" width="95" />
   </a>
   &nbsp;&nbsp;
   <a href="https://www.credly.com/badges/4f1be82d-8696-43c3-bd48-f7f0929caa05/public_url">
-    <img src="./cloud_prac.png" alt="AWS Cloud Practitioner badge" width="95" />
+    <img src="./cloud_pract.png" alt="AWS Cloud Practitioner badge" width="95" />
   </a>
   &nbsp;&nbsp;
   <a href="https://www.credly.com/badges/b0413ad5-4e3a-4af8-8174-ddadc844ae04/public_url">
@@ -68,35 +72,11 @@ Software engineer and AI/ML developer based in Nairobi, Kenya, with a telecom NO
 <br>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=26&color=2EA043&center=true&vCenter=true&width=900&height=60&repeat=false&lines=Skills+I+gained+from+the+hands-on+scenario+labs" alt="Skills I gained from the hands-on scenario labs" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=26&color=2EA043&center=true&vCenter=true&width=900&height=60&pause=2500&lines=Skills+I+gained+from+the+hands-on+scenario+labs" alt="Skills I gained from the hands-on scenario labs" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Amazon%20Web%20Services%20%28AWS%29-FF9900?style=for-the-badge" alt="Amazon Web Services (AWS)" />
-  <img src="https://img.shields.io/badge/Cloud%20Computing-FF9900?style=for-the-badge" alt="Cloud Computing" />
-  <img src="https://img.shields.io/badge/Cloud%20Architecture-FF9900?style=for-the-badge" alt="Cloud Architecture" />
-  <img src="https://img.shields.io/badge/Cloud%20Infrastructure-FF9900?style=for-the-badge" alt="Cloud Infrastructure" />
-  <img src="https://img.shields.io/badge/Solution%20Architecture-FF9900?style=for-the-badge" alt="Solution Architecture" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Artificial%20Intelligence%20%28AI%29-A371F7?style=for-the-badge" alt="Artificial Intelligence (AI)" />
-  <img src="https://img.shields.io/badge/Generative%20AI-A371F7?style=for-the-badge" alt="Generative AI" />
-  <img src="https://img.shields.io/badge/Machine%20Learning%20%28ML%29-A371F7?style=for-the-badge" alt="Machine Learning (ML)" />
-  <img src="https://img.shields.io/badge/Prompt%20Engineering-A371F7?style=for-the-badge" alt="Prompt Engineering" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Cloud%20Security-2EA043?style=for-the-badge" alt="Cloud Security" />
-  <img src="https://img.shields.io/badge/Data%20Security-2EA043?style=for-the-badge" alt="Data Security" />
-  <img src="https://img.shields.io/badge/Identity%20and%20Access%20Management%20%28IAM%29-2EA043?style=for-the-badge" alt="Identity and Access Management (IAM)" />
-  <img src="https://img.shields.io/badge/Security%20Engineering-2EA043?style=for-the-badge" alt="Security Engineering" />
-  <img src="https://img.shields.io/badge/Security%20Management-2EA043?style=for-the-badge" alt="Security Management" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Data%20Engineering-0A66C2?style=for-the-badge" alt="Data Engineering" />
-  <img src="https://img.shields.io/badge/Software%20Coding-0A66C2?style=for-the-badge" alt="Software Coding" />
+  <img src="./skills.svg" width="900" alt="Skills: AWS, Cloud Computing, Cloud Architecture, Cloud Infrastructure, Solution Architecture, AI, Generative AI, Machine Learning, Prompt Engineering, Cloud Security, Data Security, IAM, Security Engineering, Security Management, Data Engineering, Software Coding" />
 </p>
 
 <br>
