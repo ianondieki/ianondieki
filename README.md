@@ -137,7 +137,7 @@ Software engineer and AI/ML developer based in Nairobi, Kenya, with a telecom NO
 ![AIF-C01](https://img.shields.io/badge/AIF--C01-in%20progress-232F3E?style=flat-square)
 
 <p align="center">
-  <img src="./img_5.jpg" alt="Safaricom Hackathon Certificate" width="520" />
+  <img src="./img_5.png" alt="Safaricom Hackathon Certificate" width="520" />
   <br>
   <sub><b>Safaricom Hackathon Certificate</b></sub>
 </p>
