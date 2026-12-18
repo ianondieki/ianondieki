@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=900&size=56&color=2EA043&center=true&vCenter=true&width=900&height=100&repeat=false&lines=Hello!+I%27m+Ian+Ondieki" alt="Hello! I'm Ian Ondieki" />
+  <img src="./hello.svg" alt="Hello! I'm Ian Ondieki" width="900" />
 </p>
 
 <p align="center">
@@ -29,12 +29,74 @@ Software engineer and AI/ML developer based in Nairobi, Kenya, with a telecom NO
 
 <br>
 
-## 🏅 AWS Microcredential
+## 🏅 AWS Badges
 
 <p align="center">
   <a href="https://www.credly.com/badges/aa019c5c-606f-45ba-871c-fb9f312d15af/public_url">
-    <img src="./aws-agentic-ai-badge.png" alt="AWS Microcredential: Agentic AI (Demonstrated)" width="160" />
+    <img src="./aws-agentic-ai-badge.png" alt="AWS Microcredential: Agentic AI (Demonstrated)" width="95" />
   </a>
+  &nbsp;&nbsp;
+  <a href="https://www.credly.com/badges/4f1be82d-8696-43c3-bd48-f7f0929caa05/public_url">
+    <img src="./cloud_prac.png" alt="AWS Cloud Practitioner badge" width="95" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.credly.com/badges/b0413ad5-4e3a-4af8-8174-ddadc844ae04/public_url">
+    <img src="./gen_ai.png" alt="AWS Generative AI badge" width="95" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.credly.com/badges/a814bec9-3f07-4c90-a3d2-695390146cc2/public_url">
+    <img src="./machine_learn.png" alt="AWS Machine Learning badge" width="95" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.credly.com/badges/d7f7dcae-0877-47aa-a3b9-f0991dfa79bb/public_url">
+    <img src="./network.png" alt="AWS Networking badge" width="95" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.credly.com/badges/51c350a5-497b-4e08-aa3f-1001a1a60225/public_url">
+    <img src="./security.png" alt="AWS Security badge" width="95" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.credly.com/badges/caf690cb-a792-450b-91cc-a946b9e4a7ae/public_url">
+    <img src="./serverless.png" alt="AWS Serverless badge" width="95" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.credly.com/badges/6fe32232-676c-4882-9100-1e8178c7b87a/public_url">
+    <img src="./solns.png" alt="AWS Solutions badge" width="95" />
+  </a>
+</p>
+
+<br>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=26&color=2EA043&center=true&vCenter=true&width=900&height=60&repeat=false&lines=Skills+I+gained+from+the+hands-on+scenario+labs" alt="Skills I gained from the hands-on scenario labs" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Amazon%20Web%20Services%20%28AWS%29-FF9900?style=for-the-badge" alt="Amazon Web Services (AWS)" />
+  <img src="https://img.shields.io/badge/Cloud%20Computing-FF9900?style=for-the-badge" alt="Cloud Computing" />
+  <img src="https://img.shields.io/badge/Cloud%20Architecture-FF9900?style=for-the-badge" alt="Cloud Architecture" />
+  <img src="https://img.shields.io/badge/Cloud%20Infrastructure-FF9900?style=for-the-badge" alt="Cloud Infrastructure" />
+  <img src="https://img.shields.io/badge/Solution%20Architecture-FF9900?style=for-the-badge" alt="Solution Architecture" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence%20%28AI%29-A371F7?style=for-the-badge" alt="Artificial Intelligence (AI)" />
+  <img src="https://img.shields.io/badge/Generative%20AI-A371F7?style=for-the-badge" alt="Generative AI" />
+  <img src="https://img.shields.io/badge/Machine%20Learning%20%28ML%29-A371F7?style=for-the-badge" alt="Machine Learning (ML)" />
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-A371F7?style=for-the-badge" alt="Prompt Engineering" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Cloud%20Security-2EA043?style=for-the-badge" alt="Cloud Security" />
+  <img src="https://img.shields.io/badge/Data%20Security-2EA043?style=for-the-badge" alt="Data Security" />
+  <img src="https://img.shields.io/badge/Identity%20and%20Access%20Management%20%28IAM%29-2EA043?style=for-the-badge" alt="Identity and Access Management (IAM)" />
+  <img src="https://img.shields.io/badge/Security%20Engineering-2EA043?style=for-the-badge" alt="Security Engineering" />
+  <img src="https://img.shields.io/badge/Security%20Management-2EA043?style=for-the-badge" alt="Security Management" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Data%20Engineering-0A66C2?style=for-the-badge" alt="Data Engineering" />
+  <img src="https://img.shields.io/badge/Software%20Coding-0A66C2?style=for-the-badge" alt="Software Coding" />
 </p>
 
 <br>
@@ -42,16 +104,56 @@ Software engineer and AI/ML developer based in Nairobi, Kenya, with a telecom NO
 ## 🛠️ Tech Stack
 
 <p>
+  <img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/GO-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
   <img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/NEXT.JS-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/FASTAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/FLASK-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/DJANGO-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/PYTORCH-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/TENSORFLOW-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/REACT%20NATIVE-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/TAILWIND%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/VITE-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/POSTGRESQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/SQLITE-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/SUPABASE-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/FIREBASE-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+  <img src="https://img.shields.io/badge/GOOGLE%20CLOUD-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
+  <img src="https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/KUBERNETES-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/TERRAFORM-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
+  <img src="https://img.shields.io/badge/GITHUB%20ACTIONS-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/CLOUDFLARE-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/HEROKU-430098?style=for-the-badge&logo=heroku&logoColor=white" alt="Heroku" />
+  <img src="https://img.shields.io/badge/NETLIFY-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify" />
+  <img src="https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
+  <img src="https://img.shields.io/badge/AZURE-0078D4?style=for-the-badge&logoColor=white" alt="Azure" />
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logoColor=FF9900" alt="AWS" />
+  <img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS%20CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/GITLAB-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" />
+  <img src="https://img.shields.io/badge/POSTMAN-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/LINUX-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/VIM-019733?style=for-the-badge&logo=vim&logoColor=white" alt="Vim" />
   <img src="https://img.shields.io/badge/BEDROCK%20AGENTCORE-FF9900?style=for-the-badge&logoColor=white" alt="Bedrock AgentCore" />
   <img src="https://img.shields.io/badge/LANGGRAPH-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
   <img src="https://img.shields.io/badge/LANGCHAIN-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
   <img src="https://img.shields.io/badge/STREAMLIT-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/VITE-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
   <img src="https://img.shields.io/badge/N8N-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
-  <img src="https://img.shields.io/badge/VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/CLAUDE%20CODE-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
   <img src="https://img.shields.io/badge/CISCO-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco" />
   <img src="https://img.shields.io/badge/JUNIPER-84B135?style=for-the-badge&logo=junipernetworks&logoColor=white" alt="Juniper" />
