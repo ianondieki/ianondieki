@@ -36,37 +36,14 @@ Software engineer and AI/ML developer based in Nairobi, Kenya, with a telecom NO
 </p>
 
 <p align="center">
-  <a href="https://www.credly.com/badges/aa019c5c-606f-45ba-871c-fb9f312d15af/public_url">
-    <img src="./aws-agentic-ai-badge.png" alt="AWS Microcredential: Agentic AI (Demonstrated)" width="95" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.credly.com/badges/4f1be82d-8696-43c3-bd48-f7f0929caa05/public_url">
-    <img src="./cloud_pract.png" alt="AWS Cloud Practitioner badge" width="95" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.credly.com/badges/b0413ad5-4e3a-4af8-8174-ddadc844ae04/public_url">
-    <img src="./gen_ai.png" alt="AWS Generative AI badge" width="95" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.credly.com/badges/a814bec9-3f07-4c90-a3d2-695390146cc2/public_url">
-    <img src="./machine_learn.png" alt="AWS Machine Learning badge" width="95" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.credly.com/badges/d7f7dcae-0877-47aa-a3b9-f0991dfa79bb/public_url">
-    <img src="./network.png" alt="AWS Networking badge" width="95" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.credly.com/badges/51c350a5-497b-4e08-aa3f-1001a1a60225/public_url">
-    <img src="./security.png" alt="AWS Security badge" width="95" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.credly.com/badges/caf690cb-a792-450b-91cc-a946b9e4a7ae/public_url">
-    <img src="./serverless.png" alt="AWS Serverless badge" width="95" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.credly.com/badges/6fe32232-676c-4882-9100-1e8178c7b87a/public_url">
-    <img src="./solns.png" alt="AWS Solutions badge" width="95" />
-  </a>
+  <a href="https://www.credly.com/badges/aa019c5c-606f-45ba-871c-fb9f312d15af/public_url"><img src="./aws-agentic-ai-badge-breathe.svg" alt="AWS Microcredential: Agentic AI (Demonstrated)" width="100" /></a>
+  <a href="https://www.credly.com/badges/4f1be82d-8696-43c3-bd48-f7f0929caa05/public_url"><img src="./cloud_pract-breathe.svg" alt="AWS Cloud Practitioner badge" width="100" /></a>
+  <a href="https://www.credly.com/badges/b0413ad5-4e3a-4af8-8174-ddadc844ae04/public_url"><img src="./gen_ai-breathe.svg" alt="AWS Generative AI badge" width="100" /></a>
+  <a href="https://www.credly.com/badges/a814bec9-3f07-4c90-a3d2-695390146cc2/public_url"><img src="./machine_learn-breathe.svg" alt="AWS Machine Learning badge" width="100" /></a>
+  <a href="https://www.credly.com/badges/d7f7dcae-0877-47aa-a3b9-f0991dfa79bb/public_url"><img src="./network-breathe.svg" alt="AWS Networking badge" width="100" /></a>
+  <a href="https://www.credly.com/badges/51c350a5-497b-4e08-aa3f-1001a1a60225/public_url"><img src="./security-breathe.svg" alt="AWS Security badge" width="100" /></a>
+  <a href="https://www.credly.com/badges/caf690cb-a792-450b-91cc-a946b9e4a7ae/public_url"><img src="./serverless-breathe.svg" alt="AWS Serverless badge" width="100" /></a>
+  <a href="https://www.credly.com/badges/6fe32232-676c-4882-9100-1e8178c7b87a/public_url"><img src="./solns-breathe.svg" alt="AWS Solutions badge" width="100" /></a>
 </p>
 
 <br>
@@ -159,6 +136,12 @@ Software engineer and AI/ML developer based in Nairobi, Kenya, with a telecom NO
 ![AWS Agentic AI](https://img.shields.io/badge/AWS%20Agentic%20AI-FF9900?style=flat-square)
 ![AIF-C01](https://img.shields.io/badge/AIF--C01-in%20progress-232F3E?style=flat-square)
 
+<p align="center">
+  <img src="./img_5.jpeg" alt="Safaricom Hackathon Certificate" width="520" />
+  <br>
+  <sub><b>Safaricom Hackathon Certificate</b></sub>
+</p>
+
 <br>
 
 ## 📌 Featured Projects
@@ -202,12 +185,22 @@ Software engineer and AI/ML developer based in Nairobi, Kenya, with a telecom NO
 
 <br>
 
+## 🎬 Recent Tech Event Highlights
+
+*A small video clip of the recent tech event I attended.*
+
+<!-- VIDEO: edit this file on github.com, delete this comment line, then drag git_video2.mp4 into the editor on the empty line below. GitHub inserts a user-attachments URL that shows as a playable player. -->
+
+https://github.com/user-attachments/assets/PASTE-YOUR-VIDEO-ID-HERE
+
+<br>
+
 ## 📈 Contribution Graph
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ianondieki&bg_color=0D1117&color=2EA043&line=2EA043&point=A371F7&area=true&area_color=2EA043&hide_border=true&custom_title=Ian%20Ondieki%27s%20Contribution%20Graph" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=ianondieki&bg_color=FFFFFF&color=2EA043&line=2EA043&point=A371F7&area=true&area_color=2EA043&hide_border=true&custom_title=Ian%20Ondieki%27s%20Contribution%20Graph" alt="Contribution graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://ghchart.rshah.org/2EA043/ianondieki" />
+    <img src="https://ghchart.rshah.org/2EA043/ianondieki" alt="Ian Ondieki's GitHub contribution graph" width="850" />
   </picture>
 </p>
 
@@ -215,9 +208,9 @@ Software engineer and AI/ML developer based in Nairobi, Kenya, with a telecom NO
 
 ## 💭 Dev Quote
 
-> *"Talk is cheap. Show me the code."*
->
-> **— Linus Torvalds**
+<p align="center">
+  <img src="./quote.svg" width="900" alt="Talk is cheap. Show me the code. — Linus Torvalds" />
+</p>
 
 <br>
 
